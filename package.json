@@ -1,0 +1,15 @@
+{
+  "name": "artesanias-online-plataforma",
+  "version": "1.0.0",
+  "description": "Sistema Web para Tienda de Artesanías Online - Plataforma de E-commerce Artesanal",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "node backend/server.js",
+    "test": "node --test backend/tests/api.test.js"
+  },
+  "author": "Quetzal Astetes Ossio, Yamil Alexis Aruquipa Duran, Kevin Aliaga Yujra"
+}

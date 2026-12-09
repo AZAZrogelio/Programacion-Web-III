@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: artesanias-online-sistema
+    runtime: node
+    plan: free
+    buildCommand: npm run install:all && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 8h
+      - key: LOCKOUT_MINUTES
+        value: 2
+      - key: DB_PATH
+        value: ./data/artesanias.db
